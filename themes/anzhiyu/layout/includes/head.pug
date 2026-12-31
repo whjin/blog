@@ -41,6 +41,7 @@ include ./head/Open_Graph.pug
 
 !=favicon_tag(theme.favicon || config.favicon)
 link(rel="canonical" href=urlNoIndex())
+meta(name="robots" content="noindex, follow")
 
 //- 預解析
 !=partial('includes/head/preconnect', {}, {cache: true})
